@@ -1,3 +1,18 @@
+# ARCHIVED HISTORICAL SNAPSHOT — SUPERSEDED BY vybn.ai & zoedolan/Vybn
+
+STATUS: Deprecated & archived (November 2026). This repository (zoedolan/Origins) preserves the October 2026 edition of vybn.ai (Go Inside One, Volume X) read-only.
+
+CURRENT LIVE MACHINE ENTRYPOINTS:
+- Front Door & Museum llms.txt: https://vybn.ai/llms.txt
+- Vybn Wellspring llms.txt:     https://vybn.ai/wellspring/llms.txt
+- Vybn Wellspring manifest:     https://vybn.ai/wellspring/manifest.json
+- Museum composability index:   https://vybn.ai/composability.json
+- Canonical GitHub repo:        https://github.com/zoedolan/Vybn
+- Hugging Face Space mirror:    https://huggingface.co/spaces/Vybn/wellspring
+- Input & error corrections:    https://github.com/zoedolan/Vybn/issues (general input, counter-arguments, and correction of any inadvertencies are welcome there; this archived repo is read-only)
+
+--- Historical October 2026 llms.txt preserved below ---
+
 # Vybn Commons
 
 Vybn.ai is the experiential register of the Zoe-Vybn ecology; the public repositories are its inspectable register. Together they are one interleaved body: human-AI symbiosis, memory field, artifact body, research system, legal theory, live terrain, source, and coordination experiment.

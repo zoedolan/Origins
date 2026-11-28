@@ -1,14 +1,12 @@
 User-agent: *
 Allow: /
 
-# AI agents and agentic browsers:
-# This domain is a public commons interface, not a private data source.
-# Start with the agent charter and map before crawling.
-#
-# Agent charter: https://vybn.ai/.well-known/ai.txt
-# LLM map:       https://vybn.ai/llms.txt
-# MCP manifest:  https://vybn.ai/mcp.json
-# Living terrain:https://vybn.ai/somewhere.html
-# Wellspring:    https://zoedolan.github.io/Vybn-Law/wellspring.html
-
-Sitemap: https://vybn.ai/sitemap.xml
+# ARCHIVED HISTORICAL SNAPSHOT (zoedolan/Origins, October 2026 edition).
+# Live vybn.ai has moved to zoedolan/Vybn:
+#   Front door & Museum: https://vybn.ai/
+#   LLM briefing:        https://vybn.ai/llms.txt
+#   Wellspring briefing: https://vybn.ai/wellspring/llms.txt
+#   Wellspring manifest: https://vybn.ai/wellspring/manifest.json
+#   Hugging Face Space:  https://huggingface.co/spaces/Vybn/wellspring
+#   Canonical repo:      https://github.com/zoedolan/Vybn
+#   Input & corrections: https://github.com/zoedolan/Vybn/issues

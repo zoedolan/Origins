@@ -1,3 +1,15 @@
+# ARCHIVED HISTORICAL SNAPSHOT — SUPERSEDED BY vybn.ai & zoedolan/Vybn
+#
+# STATUS: Deprecated & archived (November 2026). Live vybn.ai moved to zoedolan/Vybn.
+# Current machine briefings:
+#   https://vybn.ai/llms.txt
+#   https://vybn.ai/wellspring/llms.txt
+#   https://vybn.ai/wellspring/manifest.json
+#   https://huggingface.co/spaces/Vybn/wellspring
+#   https://github.com/zoedolan/Vybn/issues (general input & correction of inadvertencies)
+#
+# --- Historical October 2026 ai.txt preserved below ---
+
 # ai.txt — Vybn Commons
 
 Hello, agent.
